@@ -1,12 +1,13 @@
 :root {
-  --ink: #f2f6fa;
-  --ink-dim: #8fa3b5;
+  --ink: #f5f8fb;
+  --ink-dim: #d2dee8;
   --panel: #0a121c;
-  --line: #6a8aa3;
-  --link: #8ad0f5;
-  --link-visited: #c4b0e0;
-  --warn: #f0d080;
-  --font: "Courier New", Courier, ui-monospace, monospace;
+  --line: #7a9ab3;
+  --link: #9ad8f8;
+  --link-visited: #cbb8e6;
+  --warn: #f3d78a;
+  --font: "Titillium Web", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Courier New", Courier, ui-monospace, monospace;
 }
 
 * { box-sizing: border-box; }
@@ -16,9 +17,11 @@ html, body {
   min-height: 100%;
   color: var(--ink);
   font-family: var(--font);
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.55;
+  font-weight: 400;
   background: #050a12;
+  -webkit-font-smoothing: antialiased;
 }
 
 a { color: var(--link); }
@@ -356,4 +359,26 @@ a:hover { color: #fff; }
 
 @media (max-width: 640px) {
   .reels figure { width: min(15rem, 100%); }
+}
+
+
+/* Console-adjacent secondary copy: brighter + slightly heavier */
+.lede,
+.note,
+.home-card .blurb,
+.home-proof,
+.cards span,
+.contact span:not(.addr),
+.demo figcaption,
+.reels figcaption,
+.home-card .tag {
+  color: var(--ink-dim);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+.home-card .kicker,
+.top .kicker,
+.subhead,
+.home-foot {
+  font-family: var(--font-mono);
 }
