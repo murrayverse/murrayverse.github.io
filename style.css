@@ -126,6 +126,14 @@ a:hover { color: #fff; }
   font-size: 1.02rem;
   line-height: 1.65;
 }
+.home-card .blurb-de {
+  margin: 0.55rem auto 0;
+  max-width: 26rem;
+  color: #a8bac9;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  font-weight: 600;
+}
 .home-doors {
   margin: 1.2rem 0 0;
   display: flex;
@@ -146,8 +154,48 @@ a:hover { color: #fff; }
   border-color: var(--link);
   color: var(--link);
 }
+.home-doors a.door-primary {
+  border-color: var(--link);
+  background: rgba(30, 70, 95, 0.95);
+  color: #fff;
+  padding: 0.45rem 0.85rem;
+}
+.home-doors a.door-primary:hover {
+  background: rgba(40, 90, 120, 0.98);
+  color: #fff;
+}
 .home-doors a::before,
 .home-doors a::after { content: none; }
+.home-demos {
+  list-style: none;
+  margin: 1.05rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.45rem;
+  text-align: left;
+}
+.home-demos a {
+  display: block;
+  padding: 0.55rem 0.65rem;
+  border: 1px solid #3a5568;
+  background: rgba(7, 16, 24, 0.9);
+  text-decoration: none;
+  color: var(--ink);
+}
+.home-demos a:hover { border-color: var(--link); }
+.home-demos strong {
+  display: block;
+  color: #fff;
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+.home-demos span {
+  display: block;
+  margin-top: 0.2rem;
+  color: var(--ink-dim);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
 .home-proof {
   margin: 1rem 0 0;
   font-size: 0.8rem;
@@ -371,6 +419,39 @@ a:hover { color: #fff; }
   font-weight: 700;
 }
 
+.prose {
+  margin: 0 0 0.35rem;
+  color: var(--ink-dim);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.65;
+}
+.faq {
+  margin: 0;
+  padding: 0;
+}
+.faq > div {
+  border-top: 1px solid #243544;
+  padding: 0.75rem 0;
+}
+.faq > div:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+.faq dt {
+  margin: 0;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+}
+.faq dd {
+  margin: 0.35rem 0 0;
+  color: var(--ink-dim);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.55;
+}
+
 .page-foot {
   margin: 1.1rem 0 0;
   text-align: center;
@@ -410,7 +491,11 @@ a:hover { color: #fff; }
 .lede,
 .note,
 .home-card .blurb,
+.home-card .blurb-de,
 .home-proof,
+.home-demos span,
+.prose,
+.faq dd,
 .cards span,
 .contact span:not(.addr),
 .demo figcaption,

@@ -1,6 +1,6 @@
 # seancmry.github.io
 
-Public portfolio for **Sean Murray** (Berlin): automation, CRM glue, HITL demos, and Ethereal Skies motion.
+Public portfolio for **Sean Murray** (Berlin): n8n / CRM automation, approve-before-write demos, how-I-work FAQ, and Ethereal Skies motion.
 
 Live: [https://seanmurray.de/](https://seanmurray.de/) (also [seancmry.github.io](https://seancmry.github.io/))
 
