@@ -1,0 +1,13 @@
+# Sean Murray
+
+> Automation engineer in Berlin. n8n workflows, CRM syncs, API glue, and human-in-the-loop checks before anything important is written.
+
+- Site: https://seanmurray.de/
+- Contact: https://seanmurray.de/contact/
+- Work / demos: https://seanmurray.de/work/
+- Email: seanmurray.de@gmail.com
+- GitHub: https://github.com/seancmry
+- LinkedIn: https://www.linkedin.com/in/seanmurrayde/
+- Location: Berlin, Germany
+- Languages: English (fluent), German (B2)
+- Hire for: n8n / Make-style workflow automation, CRM–ops integrations (HubSpot, Pipedrive, Salesforce used), API glue, approve-before-write HITL installs

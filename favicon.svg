@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Sean Murray">
+  <rect width="32" height="32" rx="7" fill="#0a121c"/>
+  <!-- draft → approve gate → write -->
+  <circle cx="6.5" cy="16" r="3.5" fill="#7a9ab3"/>
+  <circle cx="25.5" cy="16" r="3.5" fill="#7a9ab3"/>
+  <rect x="12" y="10" width="8" height="12" rx="2" fill="none" stroke="#9ad8f8" stroke-width="2.2"/>
+  <polyline points="14.2,16.2 15.8,17.8 18.2,14.2" fill="none" stroke="#9ad8f8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="10" y1="16" x2="12" y2="16" stroke="#7a9ab3" stroke-width="2" stroke-linecap="round"/>
+  <line x1="20" y1="16" x2="22" y2="16" stroke="#7a9ab3" stroke-width="2" stroke-linecap="round"/>
+</svg>
