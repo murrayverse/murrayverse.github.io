@@ -4,4 +4,4 @@ Public portfolio for **Sean Murray** (Berlin): automation, CRM glue, HITL demos,
 
 Live: [https://seancmry.github.io/](https://seancmry.github.io/)
 
-Landing and motion videos are hosted as [Release `media-v1`](https://github.com/seancmry/seancmry.github.io/releases/tag/media-v1), not in the git tree.
+Short clips live under `media/`. Larger Ethereal Skies renders stay off this site.
