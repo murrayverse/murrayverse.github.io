@@ -4,11 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>work — Sean Murray</title>
-  <meta name="description" content="Public automation demos by Sean Murray." />
-  <link rel="canonical" href="https://seancmry.github.io/work/" />
-  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="../style.css?v=20261204c" />
 </head>
-<body class="inner">
+<body>
+  <video class="bg-video" src="../media/landing-framed.mp4?v=20261204c" muted loop playsinline autoplay aria-hidden="true"></video>
+  <div class="bg-shade" aria-hidden="true"></div>
+
   <div class="page">
     <header class="top">
       <p class="kicker">&gt; seancmry / work</p>
@@ -16,7 +17,7 @@
       <p class="lede">Berlin. Automation, CRM, and the workflow around them.</p>
       <nav class="nav" aria-label="Primary">
         <a href="../">home</a>
-        <a href="./" aria-current="page">work</a>
+        <a href="../work/" aria-current="page">work</a>
         <a href="../motion/">motion</a>
         <a href="../contact/">contact</a>
       </nav>
@@ -25,32 +26,17 @@
       <h2>./work</h2>
       <p class="note">Public demos. Open a folder on GitHub.</p>
       <ul class="cards">
-        <li>
-          <a href="https://github.com/seancmry/contact-engine">
-            <strong>contact-engine/</strong>
-            <span>Who gets the next marketing email, at which level, and why.</span>
-          </a>
-        </li>
-        <li>
-          <a href="https://github.com/seancmry/competitor-watchdesk">
-            <strong>watch-desk/</strong>
-            <span>One report when a competitor page changes.</span>
-          </a>
-        </li>
-        <li>
-          <a href="https://github.com/seancmry/content-gate">
-            <strong>content-gate/</strong>
-            <span>Three facts must agree, or the page stays held.</span>
-          </a>
-        </li>
-        <li>
-          <a href="https://github.com/seancmry/automation">
-            <strong>hr-note/</strong>
-            <span>Nothing is saved until a person approves it.</span>
-          </a>
-        </li>
+        <li><a href="https://github.com/seancmry/contact-engine"><strong>contact-engine/</strong><span>Who gets the next marketing email, at which level, and why.</span></a></li>
+        <li><a href="https://github.com/seancmry/competitor-watchdesk"><strong>watch-desk/</strong><span>One report when a competitor page changes.</span></a></li>
+        <li><a href="https://github.com/seancmry/content-gate"><strong>content-gate/</strong><span>Three facts must agree, or the page stays held.</span></a></li>
+        <li><a href="https://github.com/seancmry/automation"><strong>hr-note/</strong><span>Nothing is saved until a person approves it.</span></a></li>
       </ul>
     </section>
   </div>
+  <script>
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('video').forEach(function (v) { v.pause(); });
+    }
+  </script>
 </body>
 </html>
