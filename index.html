@@ -10,37 +10,43 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="landing">
-    <video class="landing-video" src="media/landing.mp4" muted loop playsinline autoplay aria-hidden="true"></video>
-    <div class="landing-grain" aria-hidden="true"></div>
-    <div class="landing-shade" aria-hidden="true"></div>
-    <div class="landing-ui">
-      <nav class="nav" aria-label="Primary">
-        <a href="./" aria-current="page">Home</a>
-        <a href="work/">Work</a>
-        <a href="motion/">Motion</a>
-        <a href="contact/">Contact</a>
-      </nav>
-      <div class="landing-copy">
-        <p class="kicker">Berlin</p>
+  <main class="home">
+    <nav class="home-nav" aria-label="Primary">
+      <a href="./">home</a>
+      <a href="work/">work</a>
+      <a href="motion/">motion</a>
+      <a href="contact/">contact</a>
+    </nav>
+
+    <div class="stage">
+      <figure class="video-frame">
+        <video src="media/landing-framed.mp4" muted loop playsinline autoplay aria-hidden="true"></video>
+        <figcaption class="video-caption">ethereal_skies / va_loop.mp4</figcaption>
+      </figure>
+
+      <div class="home-copy">
+        <p class="kicker">&gt; berlin · automation</p>
         <h1>Sean Murray</h1>
-        <p>I wire the boring systems so teams stop copying data by hand — n8n, CRM glue, and a human check before anything risky writes.</p>
-        <div class="doors">
-          <a href="work/">Work</a>
-          <a href="motion/">Motion</a>
-          <a href="contact/">Contact</a>
+        <p class="tag">index.html</p>
+        <p class="blurb">I wire the boring systems so teams stop copying data by hand — n8n, CRM glue, and a human check before anything risky writes.</p>
+        <div class="home-doors">
+          <a href="work/">work</a>
+          <a href="motion/">motion</a>
+          <a href="contact/">hire</a>
         </div>
-        <p class="landing-proof">
-          <a href="https://github.com/seancmry">GitHub</a> ·
-          <a href="https://www.linkedin.com/in/seanmurrayde/">LinkedIn</a> ·
-          <a href="contact/">Hire</a>
+        <p class="home-proof">
+          <a href="https://github.com/seancmry">github</a> ·
+          <a href="https://www.linkedin.com/in/seanmurrayde/">linkedin</a> ·
+          <a href="contact/">contact</a>
         </p>
       </div>
     </div>
-  </div>
+
+    <p class="home-foot">&lt;!-- seancmry.github.io — local craft, public proof --&gt;</p>
+  </main>
   <script>
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      var v = document.querySelector('.landing-video');
+      var v = document.querySelector('.video-frame video');
       if (v) v.pause();
     }
   </script>
