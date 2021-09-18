@@ -82,6 +82,12 @@ a:hover { color: #fff; }
   background: rgba(4, 10, 18, 0.92);
 }
 .home-nav a { text-decoration: underline; text-underline-offset: 0.15em; }
+.home-nav a[aria-current="page"] {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid #fff;
+}
 
 .home-card {
   width: 100%;
@@ -177,6 +183,7 @@ a:hover { color: #fff; }
   color: var(--warn);
   font-size: 0.76rem;
   letter-spacing: 0.03em;
+  text-transform: uppercase;
 }
 .top h1 {
   margin: 0.25rem 0 0;
@@ -345,6 +352,16 @@ a:hover { color: #fff; }
   font-size: 0.86rem;
 }
 .hr { border: 0; border-top: 1px dashed var(--line); margin: 0.95rem 0; }
+
+.page-foot {
+  margin: 1.1rem 0 0;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--ink-dim);
+  font-weight: 600;
+}
+.page-foot a { color: var(--ink-dim); }
+.page-foot a:hover { color: var(--link); }
 
 @media (min-width: 720px) {
   .reels {
