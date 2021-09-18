@@ -1,7 +1,7 @@
 :root {
   --ink: #e8f0f6;
   --ink-dim: #9bb0c2;
-  --panel: rgba(4, 10, 18, 0.88);
+  --panel: rgba(4, 10, 18, 0.9);
   --line: #6a8aa3;
   --link: #7ec8ef;
   --link-visited: #b7a0d9;
@@ -17,7 +17,7 @@ html, body {
   color: var(--ink);
   font-family: var(--font);
   font-size: 15px;
-  line-height: 1.5;
+  line-height: 1.55;
   background: #050a12;
 }
 
@@ -25,7 +25,7 @@ a { color: var(--link); }
 a:visited { color: var(--link-visited); }
 a:hover { color: #fff; }
 
-/* Shared full-bleed bg video for inner pages */
+/* Full-bleed bg video (home + inner pages) */
 .bg-video {
   position: fixed;
   inset: 0;
@@ -43,7 +43,7 @@ a:hover { color: #fff; }
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  background: rgba(5, 10, 18, 0.48);
+  background: rgba(5, 10, 18, 0.52);
 }
 
 /* ---- Home ---- */
@@ -54,18 +54,18 @@ a:hover { color: #fff; }
   min-height: 100dvh;
   display: grid;
   place-items: center;
-  padding: 1.25rem 1rem 1.5rem;
+  padding: 1.5rem 1rem 2rem;
   text-align: center;
 }
 
 .home-inner {
-  width: min(100%, 28rem);
+  width: min(100%, 30rem);
   margin-left: auto;
   margin-right: auto;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.85rem;
+  gap: 1rem;
 }
 
 .home-nav {
@@ -74,59 +74,48 @@ a:hover { color: #fff; }
   gap: 0.35rem 1rem;
   justify-content: center;
   font-size: 0.95rem;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid var(--line);
+  background: var(--panel);
 }
 .home-nav a { text-decoration: underline; text-underline-offset: 0.15em; }
 
-.video-frame {
-  width: min(100%, 9.75rem);
-  margin: 0 auto;
-  padding: 0.35rem;
-  border: 1px solid var(--line);
-  background: #000;
-  box-shadow: 0 14px 40px rgba(0,0,0,.5);
-}
-.video-frame video {
-  display: block;
+.home-card {
   width: 100%;
-  height: auto;
-  aspect-ratio: 9 / 16;
-  object-fit: cover;
-  background: #000;
-}
-.video-caption {
-  margin: 0.3rem 0 0;
-  font-size: 0.68rem;
-  color: var(--ink-dim);
+  padding: 1.25rem 1.15rem 1.35rem;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  text-align: center;
+  box-shadow: 0 18px 50px rgba(0,0,0,.4);
 }
 
-.home-copy {
-  width: 100%;
-  text-align: center;
-}
-.home-copy .kicker {
+.home-card .kicker {
   margin: 0;
   color: var(--warn);
-  font-size: 0.8rem;
+  font-size: 0.82rem;
 }
-.home-copy h1 {
-  margin: 0.3rem 0 0;
-  font-size: clamp(1.7rem, 5vw, 2.15rem);
+.home-card h1 {
+  margin: 0.4rem 0 0;
+  font-size: clamp(1.85rem, 5vw, 2.35rem);
   font-weight: 700;
   letter-spacing: 0.01em;
+  color: #fff;
+  text-shadow: 0 1px 0 rgba(0,0,0,.35);
 }
-.home-copy .tag {
-  margin: 0.4rem 0 0;
+.home-card .tag {
+  margin: 0.45rem 0 0;
   color: var(--ink-dim);
-  font-size: 0.9rem;
+  font-size: 0.92rem;
 }
-.home-copy .blurb {
-  margin: 0.65rem auto 0;
-  max-width: 24rem;
+.home-card .blurb {
+  margin: 0.85rem auto 0;
+  max-width: 26rem;
   color: var(--ink);
-  font-size: 0.95rem;
+  font-size: 1rem;
+  line-height: 1.6;
 }
 .home-doors {
-  margin: 0.9rem 0 0;
+  margin: 1.05rem 0 0;
   display: flex;
   flex-wrap: wrap;
   gap: 0.55rem 1rem;
@@ -136,14 +125,17 @@ a:hover { color: #fff; }
 .home-doors a::before { content: "["; color: var(--ink-dim); }
 .home-doors a::after { content: "]"; color: var(--ink-dim); }
 .home-proof {
-  margin: 0.7rem 0 0;
-  font-size: 0.82rem;
+  margin: 0.85rem 0 0;
+  font-size: 0.84rem;
   color: var(--ink-dim);
 }
 .home-foot {
   margin: 0;
-  font-size: 0.7rem;
+  font-size: 0.72rem;
   color: var(--ink-dim);
+  padding: 0.35rem 0.65rem;
+  background: rgba(4, 10, 18, 0.65);
+  border: 1px solid transparent;
 }
 
 /* ---- Inner pages ---- */
@@ -215,7 +207,29 @@ a:hover { color: #fff; }
 .cards strong { display: block; color: var(--link); font-weight: 700; }
 .cards span { display: block; margin-top: 0.25rem; color: var(--ink-dim); font-size: 0.88rem; }
 
-/* Motion reels: clear separation, row when there is room */
+/* Landscape demo clip (n8n) */
+.demo {
+  margin: 0 0 1.1rem;
+  padding: 0;
+}
+.demo video,
+.demo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #000;
+  border: 1px solid var(--line);
+}
+.demo figcaption {
+  margin: 0.45rem 0 0;
+  font-size: 0.78rem;
+  color: var(--ink-dim);
+  text-align: center;
+}
+
+/* Motion reels */
 .reels {
   display: flex;
   flex-wrap: wrap;
