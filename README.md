@@ -1,7 +1,7 @@
 # seancmry.github.io
 
-Static landing page for <https://seancmry.github.io>.
+Public portfolio for **Sean Murray** (Berlin): automation, CRM glue, HITL demos, and Ethereal Skies motion.
 
-Bio and links into the public GitHub work. Experience detail lives on LinkedIn and in application packs, not duplicated here.
+Live: [https://seancmry.github.io/](https://seancmry.github.io/)
 
-Edit `index.html` / `style.css`, push `main`, GitHub Pages serves it. No build step.
+Landing and motion videos are hosted as [Release `media-v1`](https://github.com/seancmry/seancmry.github.io/releases/tag/media-v1), not in the git tree.
