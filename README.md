@@ -1,15 +1,7 @@
 # seancmry.github.io
 
-Source for the personal site at <https://seancmry.github.io>. Static HTML and CSS. GitHub Pages serves `main`.
+Static landing page for <https://seancmry.github.io>.
 
-**Live:** open <https://seancmry.github.io>.
+Bio and links into the public GitHub work. Experience detail lives on LinkedIn and in application packs, not duplicated here.
 
-**Locally:**
-
-```bash
-git clone https://github.com/seancmry/seancmry.github.io.git
-cd seancmry.github.io
-open index.html
-```
-
-There is no build step. Edit `index.html` or `style.css`, commit, and push to `main` to publish.
+Edit `index.html` / `style.css`, push `main`, GitHub Pages serves it. No build step.
